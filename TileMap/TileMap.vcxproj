@@ -24,6 +24,7 @@
     <ProjectGuid>{bc22aee1-353d-4626-aabd-1ccde6b926d8}</ProjectGuid>
     <RootNamespace>TileMap</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>TileMapOLD</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
