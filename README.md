@@ -180,3 +180,7 @@ TileMap/
 
 - Contains duplicate files with a ` (2)` suffix (for example `Tile (2).cpp`, `README (2).md`).
 - `TileMap.sln` is deleted from the working tree (unstaged); `TileMapOLDVersionNonUpdated.sln` is present.
+- Most files in this copy exist twice, as `name` and `name (2)` (for example `character.cpp` / `character (2).cpp`, `TileMapOLDVersionNonUpdated.sln` / `TileMapOLDVersionNonUpdated (2).sln`, `README.md` / `README (2).md`); the `(2)` files are kept as backups.
+- Project toolset is `v142`; `TileMap.sln` is tracked in git but deleted from this working copy (`TileMapOLDVersionNonUpdated.sln` is the solution present).
+- `README.md` and `README (2).md` originally both contained only the title "TileMap".
+- An identical copy formerly at `ArcKnight01/ContainerForOldGitHubArcKnight01/` was merged into this one; the main TileMap repo lives at `C++ Repositories/TileMap`.
