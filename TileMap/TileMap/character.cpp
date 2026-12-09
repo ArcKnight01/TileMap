@@ -9,12 +9,12 @@ Character::Character(Board& bref, int spawnPos) {
 	prevTilePosition = 0;
 	position = boardref->getTilePos(tilePosition);
 	velocity = sf::Vector2f(0.f, 0.f);
-	acceleration = sf::Vector2f(0.05f, 0.05f);
-	characterShape.setFillColor(sf::Color::Blue);
+	acceleration = sf::Vector2f(0.06f, 0.06f);
+	characterShape.setFillColor(sf::Color::Black);
 	height = boardref->tileH, width = boardref->tileW;
 	characterShape.setRadius(width * 0.5);
 	characterShape.setOutlineColor(sf::Color::Red);
-	//characterShape.set
+	
 	
 }
 
@@ -22,7 +22,7 @@ void Character::update()
 {
 	getTile();
 	move();
-	
+	//draw?
 	
 }
 
@@ -60,7 +60,12 @@ void Character::getTile()
 void Character::drawCharacter(sf::RenderWindow& window)
 {
 	characterShape.setPosition(position);
+	//set pos of sprite:
+
+
 	window.draw(characterShape);
+
+	//draw sprite
 }
 
 void Character::move()
