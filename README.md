@@ -134,3 +134,5 @@ It marks the tile it's standing on as a yellow `checkpoint`.
 ## Notes
 
 - Created September 2022.
+- Branch [`vs2022-v143-retarget`](https://github.com/ArcKnight01/TileMap/tree/vs2022-v143-retarget): same code, project retargeted to Visual Studio 2022 (PlatformToolset `v143`); from the former local copy `ArcKnight01/TileMap`.
+- Branch [`tilemapold-variant`](https://github.com/ArcKnight01/TileMap/tree/tilemapold-variant): same code, solution renamed `TileMapOLD.sln` / project name `TileMapOLD`; from the former local copy `GitHub/TileMap`.
